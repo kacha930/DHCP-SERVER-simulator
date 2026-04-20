@@ -1,0 +1,33 @@
+{
+  "server_ip": "0.0.0.0",
+  "port": 6767,
+
+  "network": {
+    "subnet": "192.168.1.",
+    "subnet_mask": "255.255.255.0",
+    "default_gateway": "192.168.1.1",
+    "dns_servers": ["8.8.8.8", "1.1.1.1"]
+  },
+
+  "ip_pool": {
+    "start": 10,
+    "end": 50
+  },
+
+  "lease": {
+    "time_seconds": 60,
+    "renewal_threshold": 30
+  },
+
+  "security": {
+    "mode": "zero_trust",
+    "allowed_devices": {
+      "AA:BB:CC:DD:EE:01": "admin-laptop"
+    }
+  },
+
+  "logging": {
+    "level": "INFO",
+    "file": "dhcp.log"
+  }
+}
